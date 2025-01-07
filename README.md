@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Vivek14k
-- 👀 I’m interested in Data science and Blockchain technologies
+- 👀 I’m interested in Data science 
 - 🌱 I’m currently studying BCA
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me vivek2005k14@gmail.com
