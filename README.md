@@ -1,6 +1,6 @@
 # Vivek Kumar
 
-BCA student focused on Python backend development, APIs, and reliable application delivery.
+MCA student focused on Python backend development, APIs, and reliable application delivery.
 
 ## Featured projects
 
